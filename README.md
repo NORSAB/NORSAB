@@ -64,6 +64,12 @@ Passionate **Data Scientist, Applied Mathematics Researcher, and BI Architect** 
 
 ---
 
+### 🗺️ More from the portfolio
+
+<a href="https://norsab.github.io/Maps/wkc-el-salvador-2026/"><strong>El Salvador 2026 &middot; Kung Fu delegation trip guide</strong></a> &mdash; itinerary, interactive map with copy-and-share locations, and per-person budget calculator, built for the Honduran National Kung Fu Federation delegation (WKC, Nov 27&ndash;29, 2026). The group used it on the trip.
+
+---
+
 ## 📚 Publications & Flagship Research
 
 <table>
