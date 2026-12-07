@@ -110,13 +110,13 @@ Passionate **Data Scientist, Applied Mathematics Researcher, and BI Architect** 
 │                               AI CERTIFICATION & DOCTORAL ROADMAP                               │
 ├─────────────────────────────────────────────────────────────────────────────────────────────────┤
 │ 2027 Target  Databricks Certified Generative AI Engineer Associate                              │
-│               • Focus: LLM fine-tuning, vector search, compound AI systems, and MLflow          │
+│              • Focus: LLM fine-tuning, vector search, compound AI systems, and MLflow          │
 ├─────────────────────────────────────────────────────────────────────────────────────────────────┤
 │ 2027 Target  Databricks Certified Data Engineer Associate                                       │
-│               • Focus: Lakehouse, ELT pipelines, Delta Lake, Unity Catalog and job orchestration │
+│              • Focus: Lakehouse, ELT pipelines, Delta Lake, Unity Catalog and orchestration│
 ├─────────────────────────────────────────────────────────────────────────────────────────────────┤
 │ 2027 Target  Ph.D. in Artificial Intelligence · UNADE México                                    │
-│               • Advanced research in non-linear dynamic systems, neural operators & AI          │
+│              • Advanced research in non-linear dynamic systems, neural operators & AI          │
 └─────────────────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
