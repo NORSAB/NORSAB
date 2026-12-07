@@ -103,21 +103,20 @@ Passionate **Data Scientist, Applied Mathematics Researcher, and BI Architect** 
 
 ---
 
-## 🎯 Current AI Specialization Track (Target 2026 &rarr; Ph.D. 2027)
+## 🎯 Current AI Specialization Track (Target 2027)
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────────────────────────┐
 │                               AI CERTIFICATION & DOCTORAL ROADMAP                               │
 ├─────────────────────────────────────────────────────────────────────────────────────────────────┤
-│ 📅 Oct 16, 2026 │ Microsoft Exam AI-103: Developing AI Apps and Agents on Azure                 │
-│                 │ • Order: 0080-6575-7302 · Candidate ID: MS0991441449 · Reg ID: 542938496      │
-│                 │ • Focus: Multi-agent orchestration, Azure OpenAI, RAG, and AI app development │
+│ 2027 Target  Databricks Certified Generative AI Engineer Associate                              │
+│               • Focus: LLM fine-tuning, vector search, compound AI systems, and MLflow          │
 ├─────────────────────────────────────────────────────────────────────────────────────────────────┤
-│ 🚀 2026 Target  │ Databricks Certified Generative AI Engineer Associate                         │
-│                 │ • Focus: LLM fine-tuning, vector search, compound AI systems, and MLflow      │
+│ 2027 Target  Databricks Certified Data Engineer Associate                                       │
+│               • Focus: Lakehouse, ELT pipelines, Delta Lake, Unity Catalog and job orchestration │
 ├─────────────────────────────────────────────────────────────────────────────────────────────────┤
-│ 🎓 2027 Target  │ Ph.D. in Artificial Intelligence · UNADE México                               │
-│                 │ • Advanced research in non-linear dynamic systems, neural operators & AI     │
+│ 2027 Target  Ph.D. in Artificial Intelligence · UNADE México                                    │
+│               • Advanced research in non-linear dynamic systems, neural operators & AI          │
 └─────────────────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
