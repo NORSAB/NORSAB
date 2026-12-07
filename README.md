@@ -47,6 +47,23 @@ Passionate **Data Scientist, Applied Mathematics Researcher, and BI Architect** 
 
 ---
 
+## 🚀 Featured Live Project
+
+<table>
+  <tr>
+    <td width="100%" valign="top">
+      <h3>⛽ Combustibles Honduras: ¿cuánto me cuesta llenar el tanque?</h3>
+      <p>Interactive web app with weekly fuel prices in Honduras (super, regular, diesel and kerosene, 2017&ndash;2026): cost of a full tank by vehicle, yearly balance, price streaks, events that moved prices and a shareable card. Originally built with <strong>Power BI Desktop for apps</strong> (Microsoft's new feature) on top of an existing Power BI semantic model; this public version runs on migrated data and is not connected to the semantic model in Fabric.</p>
+      <p>
+        <a href="https://norsab.github.io/combustibles-honduras/"><img src="https://img.shields.io/badge/Open_the_app-Live-2F55E8?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live app"/></a>
+        <a href="https://github.com/NORSAB/combustibles-honduras"><img src="https://img.shields.io/badge/Source_code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 📚 Publications & Flagship Research
 
 <table>
@@ -204,7 +221,7 @@ Passionate **Data Scientist, Applied Mathematics Researcher, and BI Architect** 
 <div align="center">
   <p>
     <a href="https://github.com/NORSAB?tab=repositories">
-      <img src="https://img.shields.io/badge/Public_Repos-12-0891b2?style=for-the-badge&logo=github&labelColor=1e293b" alt="Public Repositories"/>
+      <img src="https://img.shields.io/badge/Public_Repos-16-0891b2?style=for-the-badge&logo=github&labelColor=1e293b" alt="Public Repositories"/>
     </a>
     <a href="https://github.com/NORSAB?tab=followers">
       <img src="https://img.shields.io/github/followers/NORSAB?label=Followers&style=for-the-badge&logo=github&color=38bdf8&labelColor=1e293b" alt="Followers"/>
